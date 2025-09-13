@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clutter Cleaner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Main App Section -->
+  <div id="mainApp">
+    <h2>Clutter Cleaner</h2>
+
+    <button onclick="startListening()">🎤 Speak</button>
+    <p><i>Or paste your text below:</i></p>
+
+    <textarea id="inputText" rows="8" placeholder="Paste or speak your cluttered text here..."></textarea>
+    
+    <button onclick="simplifyText()">Simplify</button>
+
+    <textarea id="outputText" rows="8" placeholder="Simplified text will appear here..."></textarea>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
